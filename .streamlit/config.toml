@@ -1,0 +1,7 @@
+# Dashboard theme: a light grey page, white panels and one blue accent.
+[theme]
+base = "light"
+primaryColor = "#2f5a96"
+backgroundColor = "#f3f5f8"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#283240"

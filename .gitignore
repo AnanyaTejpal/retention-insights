@@ -1,0 +1,4 @@
+app.duckdb
+app.tmp
+.venv/
+__pycache__/
