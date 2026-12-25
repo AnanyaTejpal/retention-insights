@@ -1,5 +1,7 @@
 # Retention Insights
 
+**Live dashboard:** https://retention-insights.streamlit.app/
+
 Product analytics on 50,000 app users: where the signup funnel leaks, who comes back, and which early behaviour goes with staying. Built with SQL on DuckDB and a Streamlit dashboard.
 
 **SQL** · **DuckDB** · **Python** · **Streamlit** · **Plotly** · **pandas**
